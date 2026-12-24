@@ -13,6 +13,8 @@ n-skills/
 ├── skills/
 │   ├── architecture-diagram/
 │   │   └── SKILL.md
+│   ├── mini-game-builder/
+│   │   └── SKILL.md
 │   ├── source-code-breakdown/
 │   │   └── SKILL.md
 │   └── speak-human/
@@ -32,6 +34,7 @@ n-skills/
 | Skill | 说明 |
 | --- | --- |
 | [`architecture-diagram`](skills/architecture-diagram/SKILL.md) | 画系统架构图、模块依赖图、核心流程图、时序图或状态机图。默认 Mermaid，分享或手调时用 Excalidraw，并约束分层清晰、控制节点密度、避免渲染报错。 |
+| [`mini-game-builder`](skills/mini-game-builder/SKILL.md) | 从零制作可玩的网页小游戏、互动小游戏或游戏原型。默认零依赖 HTML5 Canvas 单文件，复杂 2D/3D 按需选 Phaser 或 Three.js，并要求核心闭环、帧率无关循环、手感反馈与实机验收。 |
 | [`source-code-breakdown`](skills/source-code-breakdown/SKILL.md) | 快速吃透开源项目、代码模块、框架原理或技术方案。按问题定位、核心架构、主调用链、设计取舍、分阶段最小可运行实现（mini 版）五步拆解，严格以源码为依据。 |
 | [`speak-human`](skills/speak-human/SKILL.md) | 发 X 帖子、写评论回复、整理技术笔记或做日常中文文字输出时，把文字写成自然、直接、克制、无 AI 味的普通工程师口吻。 |
 
@@ -57,6 +60,16 @@ n-skills/
 | [softaworks/agent-toolkit (mermaid-diagrams)](https://github.com/softaworks/agent-toolkit/blob/main/skills/mermaid-diagrams/SKILL.md) | 覆盖流程图、时序图、类图、ER 图、状态图与 C4 架构图 |
 | [full-stack-skills/drawio-skills](https://github.com/full-stack-skills/drawio-skills) | `drawio-architecture` 与 `drawio-flowchart`，适合正式评审和 draw.io/Confluence |
 | [konraddzbik/architecture-diagram-skill](https://github.com/konraddzbik/architecture-diagram-skill) | 单文件可交互 HTML 架构图，支持导出 Mermaid 和 `.drawio` |
+
+### 小游戏开发（Game Dev）
+
+| 仓库 | 说明 |
+| --- | --- |
+| [abagames/agentic-gamedev-skills](https://github.com/abagames/agentic-gamedev-skills) | 专攻小游戏的 Skill 套装，覆盖玩法构思、视觉反馈、程序化音效、街机化收尾与试玩验证 |
+| [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | 82 个游戏开发 Skill，覆盖 Phaser 4、PixiJS 8、Three.js、Godot、Unity 等，含 `web-game-playtest` 自动试玩 |
+| [phaserjs/phaser (skills)](https://github.com/phaserjs/phaser/tree/master/skills) | Phaser 4 官方维护的 Agent Skills，避免误用过时的 Phaser 3 API |
+| [sickn33/agentic-awesome-skills (web-games)](https://agent-skills.md/skills/sickn33/agentic-awesome-skills/web-games) | 网页游戏选型与避坑指南（Raw Canvas / Kaplay / Phaser / PixiJS / Three.js 决策树与音频解锁） |
+| [github/awesome-copilot (game-engine)](https://agent-skills.md/skills/github/awesome-copilot/game-engine) | HTML5 Canvas / WebGL 轻量引擎与常见小游戏起步模板 |
 
 ## 三、在各工具中使用
 
