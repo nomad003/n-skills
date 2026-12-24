@@ -11,6 +11,8 @@
 ```text
 n-skills/
 ├── skills/
+│   ├── architecture-diagram/
+│   │   └── SKILL.md
 │   ├── source-code-breakdown/
 │   │   └── SKILL.md
 │   └── speak-human/
@@ -29,6 +31,7 @@ n-skills/
 
 | Skill | 说明 |
 | --- | --- |
+| [`architecture-diagram`](skills/architecture-diagram/SKILL.md) | 画系统架构图、模块依赖图、核心流程图、时序图或状态机图。默认 Mermaid，分享或手调时用 Excalidraw，并约束分层清晰、控制节点密度、避免渲染报错。 |
 | [`source-code-breakdown`](skills/source-code-breakdown/SKILL.md) | 快速吃透开源项目、代码模块、框架原理或技术方案。按问题定位、核心架构、主调用链、设计取舍、分阶段最小可运行实现（mini 版）五步拆解，严格以源码为依据。 |
 | [`speak-human`](skills/speak-human/SKILL.md) | 发 X 帖子、写评论回复、整理技术笔记或做日常中文文字输出时，把文字写成自然、直接、克制、无 AI 味的普通工程师口吻。 |
 
@@ -43,6 +46,17 @@ n-skills/
 | [anthropics/skills](https://github.com/anthropics/skills) | 官方示范包 | `skill-creator`、`frontend-design`、`pdf` / `docx` / `xlsx` / `pptx` |
 | [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | 面向 Agent 的浏览器自动化 CLI | — |
 | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | Web / 前端规范 | `web-design-guidelines`、`vercel-react-best-practices` |
+
+### 架构与流程图（Diagrams）
+
+| 仓库 | 说明 |
+| --- | --- |
+| [coleam00/excalidraw-diagram-skill](https://github.com/coleam00/excalidraw-diagram-skill) | 手绘风 `.excalidraw` JSON 生成，自带配色规范和视觉校验闭环 |
+| [NousResearch/hermes-agent (excalidraw)](https://agent-skills.md/skills/NousResearch/hermes-agent/excalidraw) | 轻量级纯 JSON Excalidraw Skill，零依赖快速出图 |
+| [mgranberry/mermaid-diagram-skill](https://github.com/mgranberry/mermaid-diagram-skill) | 高质量 Mermaid 图，带语义配色和 `mmdc` 导出脚本 |
+| [softaworks/agent-toolkit (mermaid-diagrams)](https://github.com/softaworks/agent-toolkit/blob/main/skills/mermaid-diagrams/SKILL.md) | 覆盖流程图、时序图、类图、ER 图、状态图与 C4 架构图 |
+| [full-stack-skills/drawio-skills](https://github.com/full-stack-skills/drawio-skills) | `drawio-architecture` 与 `drawio-flowchart`，适合正式评审和 draw.io/Confluence |
+| [konraddzbik/architecture-diagram-skill](https://github.com/konraddzbik/architecture-diagram-skill) | 单文件可交互 HTML 架构图，支持导出 Mermaid 和 `.drawio` |
 
 ## 三、在各工具中使用
 
