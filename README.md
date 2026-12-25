@@ -13,6 +13,8 @@ n-skills/
 ├── skills/
 │   ├── architecture-diagram/
 │   │   └── SKILL.md
+│   ├── design-taste/
+│   │   └── SKILL.md
 │   ├── mini-game-builder/
 │   │   └── SKILL.md
 │   ├── source-code-breakdown/
@@ -34,6 +36,7 @@ n-skills/
 | Skill | 说明 |
 | --- | --- |
 | [`architecture-diagram`](skills/architecture-diagram/SKILL.md) | 画系统架构图、模块依赖图、核心流程图、时序图或状态机图。默认 Mermaid，分享或手调时用 Excalidraw，并约束分层清晰、控制节点密度、避免渲染报错。 |
+| [`design-taste`](skills/design-taste/SKILL.md) | 设计、美化、重构或评审网页、应用界面、仪表盘、落地页或 UI 组件。先定设计方向与视觉锚点，严格去 AI 模板味，规范配色、排版层级、留白、交互状态与动效克制。 |
 | [`mini-game-builder`](skills/mini-game-builder/SKILL.md) | 从零制作可玩的网页小游戏、互动小游戏或游戏原型。默认零依赖 HTML5 Canvas 单文件，复杂 2D/3D 按需选 Phaser 或 Three.js，并要求核心闭环、帧率无关循环、手感反馈与实机验收。 |
 | [`source-code-breakdown`](skills/source-code-breakdown/SKILL.md) | 快速吃透开源项目、代码模块、框架原理或技术方案。按问题定位、核心架构、主调用链、设计取舍、分阶段最小可运行实现（mini 版）五步拆解，严格以源码为依据。 |
 | [`speak-human`](skills/speak-human/SKILL.md) | 发 X 帖子、写评论回复、整理技术笔记或做日常中文文字输出时，把文字写成自然、直接、克制、无 AI 味的普通工程师口吻。 |
@@ -70,6 +73,16 @@ n-skills/
 | [phaserjs/phaser (skills)](https://github.com/phaserjs/phaser/tree/master/skills) | Phaser 4 官方维护的 Agent Skills，避免误用过时的 Phaser 3 API |
 | [sickn33/agentic-awesome-skills (web-games)](https://agent-skills.md/skills/sickn33/agentic-awesome-skills/web-games) | 网页游戏选型与避坑指南（Raw Canvas / Kaplay / Phaser / PixiJS / Three.js 决策树与音频解锁） |
 | [github/awesome-copilot (game-engine)](https://agent-skills.md/skills/github/awesome-copilot/game-engine) | HTML5 Canvas / WebGL 轻量引擎与常见小游戏起步模板 |
+
+### 设计与审美（Design & UI）
+
+| 仓库 | 说明 |
+| --- | --- |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 界面打磨与去 AI 味工具箱（`polish`、`critique`、`audit`、`quieter`、`bolder`、`typeset`），最适合重构和优化现有界面 |
+| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 主打视觉方向与艺术指导（`design-taste-frontend`），带本地多尺寸浏览器检查，适合新站点、落地页和仪表盘 |
+| [anthropics/skills (frontend-design)](https://github.com/anthropics/skills/tree/main/skills/frontend-design) | Anthropic 官方前端审美基线，防止生成千篇一律的紫蓝渐变模板页 |
+| [emilkowalski/skills](https://github.com/emilkowalski/skills) | 动效与微交互工程规范（`emil-design-eng`），专治僵硬或浮夸动画 |
+| [jakubkrehel/skills](https://github.com/jakubkrehel/skills) | 细节打磨套件（`better-interface`、`better-ui`、`better-motion`、`better-typography`、`better-colors`），给出圆角、阴影、字阶与对比度具体标准 |
 
 ## 三、在各工具中使用
 
