@@ -37,7 +37,7 @@ n-skills/
 | --- | --- |
 | [`architecture-diagram`](skills/architecture-diagram/SKILL.md) | 画系统架构图、模块依赖图、核心流程图、时序图或状态机图。默认 Mermaid，分享或手调时用 Excalidraw，并约束分层清晰、控制节点密度、避免渲染报错。 |
 | [`design-taste`](skills/design-taste/SKILL.md) | 设计、美化、重构或评审网页、应用界面、仪表盘、落地页或 UI 组件。先定设计方向与视觉锚点，严格去 AI 模板味，规范配色、排版层级、留白、交互状态与动效克制。 |
-| [`mini-game-builder`](skills/mini-game-builder/SKILL.md) | 从零制作可玩的网页小游戏、互动小游戏或游戏原型。默认零依赖 HTML5 Canvas 单文件，复杂 2D/3D 按需选 Phaser 或 Three.js，并要求核心闭环、帧率无关循环、手感反馈与实机验收。 |
+| [`mini-game-builder`](skills/mini-game-builder/SKILL.md) | 从零制作或迭代可玩的网页小游戏、互动小游戏或游戏原型。覆盖想法脑爆与设计契约、高清 2D/3D 资源管线、核心玩法架构、手感音画、Playwright 自动化与多端实机测试、多平台打包发布全流程。 |
 | [`source-code-breakdown`](skills/source-code-breakdown/SKILL.md) | 快速吃透开源项目、代码模块、框架原理或技术方案。按问题定位、核心架构、主调用链、设计取舍、分阶段最小可运行实现（mini 版）五步拆解，严格以源码为依据。 |
 | [`speak-human`](skills/speak-human/SKILL.md) | 发 X 帖子、写评论回复、整理技术笔记或做日常中文文字输出时，把文字写成自然、直接、克制、无 AI 味的普通工程师口吻。 |
 
